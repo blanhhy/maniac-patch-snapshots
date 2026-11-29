@@ -1,3 +1,7 @@
+**→** [Latest Releases](https://github.com/blanhhy/maniac-patch-snapshots/releases/latest)
+
+---
+
 For more information, please refer to:
 
 - [Maniac Patch Official Page](https://bingshan1024.github.io/steam2003_maniacs/)
