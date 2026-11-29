@@ -1,5 +1,7 @@
 **→** [Latest Releases](https://github.com/blanhhy/maniac-patch-snapshots/releases/latest)
 
+Documentation for Maniac Patch is typically included within the release.
+
 ---
 
 For more information, please refer to:
